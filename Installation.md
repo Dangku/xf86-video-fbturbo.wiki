@@ -1,4 +1,4 @@
-==== Installation as just a replacement for xf86-video-fbdev (without X11 EGL support for OpenGL ES) ====
+Installation as just a replacement for xf86-video-fbdev (without X11 EGL support for OpenGL ES)
 
 On a Debian-based system such as Debian Wheezy or Raspbian, you will
 need to install a number of packages:
