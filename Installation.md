@@ -26,11 +26,11 @@ and copy the default xorg.conf subfile to the right location (if you already hav
         sudo cp xorg.conf /etc/X11/xorg.conf
 
 The list of hardware suitable for this configuration:
-* [http://www.raspberrypi.org/ Raspberry Pi] (3D is not properly integrated with X11, but still usable via dispmanx)
-* [http://beagleboard.org/ Beagleboard] (3D and XVideo support are missing, so xf86-video-omapfb or pvr may be preferable)
-* [http://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices/samsung-arm-chromebook ARM Chromebook] (3D support is missing, so xf86-video-armsoc may be preferable)
+* [Raspberry Pi](http://www.raspberrypi.org/)(3D is not properly integrated with X11, but still usable via dispmanx)
+* [Beagleboard](http://beagleboard.org/)(3D and XVideo support are missing, so xf86-video-omapfb or pvr may be preferable)
+* [ARM Chromebook](http://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices/samsung-arm-chromebook )(3D support is missing, so xf86-video-armsoc may be preferable)
 
-==== Installation with additional X11 EGL support for OpenGL ES (provided by Mali 400 binary drivers) ====
+Installation with additional X11 EGL support for OpenGL ES (provided by Mali 400 binary drivers)
 
 Check http://linux-sunxi.org/Mali_binary_driver
 
