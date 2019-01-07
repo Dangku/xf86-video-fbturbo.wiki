@@ -35,5 +35,5 @@ Installation with additional X11 EGL support for OpenGL ES (provided by Mali 400
 Check http://linux-sunxi.org/Mali_binary_driver
 
 The list of hardware suitable for this configuration:
-* [http://cubieboard.org/ Cubieboard] or anything else powered by Allwinner A10/A13/A20
-* [http://www.hardkernel.com/renewal_2011/main.php ODROID-X/X2/U/U2]
+* [Cubieboard](http://cubieboard.org/)or anything else powered by Allwinner A10/A13/A20
+* [ODROID-X/X2/U/U2](http://www.hardkernel.com/renewal_2011/main.php )
